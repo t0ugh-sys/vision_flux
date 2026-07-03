@@ -1,0 +1,254 @@
+{"input": "input/000000000009.jpg", "output": "edge/000000000009_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000009.jpg", "output": "detection/000000000009_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000025.jpg", "output": "edge/000000000025_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000025.jpg", "output": "detection/000000000025_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000030.jpg", "output": "edge/000000000030_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000030.jpg", "output": "detection/000000000030_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000034.jpg", "output": "edge/000000000034_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000034.jpg", "output": "detection/000000000034_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000036.jpg", "output": "edge/000000000036_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000036.jpg", "output": "detection/000000000036_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000042.jpg", "output": "edge/000000000042_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000042.jpg", "output": "detection/000000000042_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000049.jpg", "output": "edge/000000000049_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000049.jpg", "output": "detection/000000000049_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000061.jpg", "output": "edge/000000000061_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000061.jpg", "output": "detection/000000000061_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000064.jpg", "output": "edge/000000000064_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000064.jpg", "output": "detection/000000000064_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000071.jpg", "output": "edge/000000000071_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000071.jpg", "output": "detection/000000000071_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000072.jpg", "output": "edge/000000000072_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000072.jpg", "output": "detection/000000000072_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000073.jpg", "output": "edge/000000000073_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000073.jpg", "output": "detection/000000000073_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000074.jpg", "output": "edge/000000000074_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000074.jpg", "output": "detection/000000000074_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000077.jpg", "output": "edge/000000000077_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000077.jpg", "output": "detection/000000000077_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000078.jpg", "output": "edge/000000000078_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000078.jpg", "output": "detection/000000000078_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000081.jpg", "output": "edge/000000000081_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000081.jpg", "output": "detection/000000000081_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000086.jpg", "output": "edge/000000000086_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000086.jpg", "output": "detection/000000000086_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000089.jpg", "output": "edge/000000000089_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000089.jpg", "output": "detection/000000000089_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000092.jpg", "output": "edge/000000000092_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000092.jpg", "output": "detection/000000000092_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000094.jpg", "output": "edge/000000000094_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000094.jpg", "output": "detection/000000000094_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000109.jpg", "output": "edge/000000000109_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000109.jpg", "output": "detection/000000000109_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000110.jpg", "output": "edge/000000000110_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000110.jpg", "output": "detection/000000000110_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000113.jpg", "output": "edge/000000000113_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000113.jpg", "output": "detection/000000000113_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000127.jpg", "output": "edge/000000000127_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000127.jpg", "output": "detection/000000000127_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000133.jpg", "output": "edge/000000000133_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000133.jpg", "output": "detection/000000000133_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000136.jpg", "output": "edge/000000000136_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000136.jpg", "output": "detection/000000000136_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000138.jpg", "output": "edge/000000000138_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000138.jpg", "output": "detection/000000000138_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000142.jpg", "output": "edge/000000000142_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000142.jpg", "output": "detection/000000000142_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000143.jpg", "output": "edge/000000000143_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000143.jpg", "output": "detection/000000000143_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000144.jpg", "output": "edge/000000000144_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000144.jpg", "output": "detection/000000000144_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000149.jpg", "output": "edge/000000000149_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000149.jpg", "output": "detection/000000000149_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000151.jpg", "output": "edge/000000000151_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000151.jpg", "output": "detection/000000000151_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000154.jpg", "output": "edge/000000000154_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000154.jpg", "output": "detection/000000000154_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000164.jpg", "output": "edge/000000000164_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000164.jpg", "output": "detection/000000000164_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000165.jpg", "output": "edge/000000000165_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000165.jpg", "output": "detection/000000000165_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000192.jpg", "output": "edge/000000000192_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000192.jpg", "output": "detection/000000000192_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000194.jpg", "output": "edge/000000000194_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000194.jpg", "output": "detection/000000000194_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000196.jpg", "output": "edge/000000000196_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000196.jpg", "output": "detection/000000000196_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000201.jpg", "output": "edge/000000000201_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000201.jpg", "output": "detection/000000000201_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000208.jpg", "output": "edge/000000000208_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000208.jpg", "output": "detection/000000000208_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000241.jpg", "output": "edge/000000000241_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000241.jpg", "output": "detection/000000000241_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000247.jpg", "output": "edge/000000000247_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000247.jpg", "output": "detection/000000000247_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000250.jpg", "output": "edge/000000000250_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000257.jpg", "output": "edge/000000000257_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000257.jpg", "output": "detection/000000000257_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000260.jpg", "output": "edge/000000000260_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000260.jpg", "output": "detection/000000000260_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000263.jpg", "output": "edge/000000000263_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000263.jpg", "output": "detection/000000000263_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000283.jpg", "output": "edge/000000000283_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000283.jpg", "output": "detection/000000000283_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000294.jpg", "output": "edge/000000000294_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000294.jpg", "output": "detection/000000000294_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000307.jpg", "output": "edge/000000000307_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000307.jpg", "output": "detection/000000000307_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000308.jpg", "output": "edge/000000000308_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000308.jpg", "output": "detection/000000000308_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000309.jpg", "output": "edge/000000000309_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000309.jpg", "output": "detection/000000000309_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000312.jpg", "output": "edge/000000000312_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000312.jpg", "output": "detection/000000000312_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000315.jpg", "output": "edge/000000000315_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000315.jpg", "output": "detection/000000000315_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000321.jpg", "output": "edge/000000000321_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000321.jpg", "output": "detection/000000000321_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000322.jpg", "output": "edge/000000000322_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000322.jpg", "output": "detection/000000000322_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000326.jpg", "output": "edge/000000000326_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000326.jpg", "output": "detection/000000000326_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000328.jpg", "output": "edge/000000000328_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000328.jpg", "output": "detection/000000000328_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000332.jpg", "output": "edge/000000000332_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000332.jpg", "output": "detection/000000000332_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000338.jpg", "output": "edge/000000000338_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000338.jpg", "output": "detection/000000000338_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000349.jpg", "output": "edge/000000000349_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000349.jpg", "output": "detection/000000000349_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000357.jpg", "output": "edge/000000000357_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000357.jpg", "output": "detection/000000000357_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000359.jpg", "output": "edge/000000000359_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000359.jpg", "output": "detection/000000000359_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000360.jpg", "output": "edge/000000000360_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000360.jpg", "output": "detection/000000000360_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000368.jpg", "output": "edge/000000000368_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000368.jpg", "output": "detection/000000000368_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000370.jpg", "output": "edge/000000000370_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000370.jpg", "output": "detection/000000000370_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000382.jpg", "output": "edge/000000000382_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000382.jpg", "output": "detection/000000000382_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000384.jpg", "output": "edge/000000000384_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000384.jpg", "output": "detection/000000000384_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000387.jpg", "output": "edge/000000000387_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000387.jpg", "output": "detection/000000000387_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000389.jpg", "output": "edge/000000000389_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000389.jpg", "output": "detection/000000000389_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000394.jpg", "output": "edge/000000000394_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000394.jpg", "output": "detection/000000000394_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000395.jpg", "output": "edge/000000000395_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000395.jpg", "output": "detection/000000000395_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000397.jpg", "output": "edge/000000000397_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000397.jpg", "output": "detection/000000000397_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000400.jpg", "output": "edge/000000000400_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000400.jpg", "output": "detection/000000000400_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000404.jpg", "output": "edge/000000000404_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000404.jpg", "output": "detection/000000000404_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000415.jpg", "output": "edge/000000000415_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000415.jpg", "output": "detection/000000000415_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000419.jpg", "output": "edge/000000000419_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000419.jpg", "output": "detection/000000000419_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000428.jpg", "output": "edge/000000000428_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000428.jpg", "output": "detection/000000000428_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000431.jpg", "output": "edge/000000000431_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000431.jpg", "output": "detection/000000000431_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000436.jpg", "output": "edge/000000000436_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000436.jpg", "output": "detection/000000000436_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000438.jpg", "output": "edge/000000000438_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000438.jpg", "output": "detection/000000000438_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000443.jpg", "output": "edge/000000000443_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000443.jpg", "output": "detection/000000000443_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000446.jpg", "output": "edge/000000000446_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000446.jpg", "output": "detection/000000000446_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000450.jpg", "output": "edge/000000000450_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000450.jpg", "output": "detection/000000000450_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000459.jpg", "output": "edge/000000000459_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000459.jpg", "output": "detection/000000000459_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000471.jpg", "output": "edge/000000000471_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000471.jpg", "output": "detection/000000000471_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000472.jpg", "output": "edge/000000000472_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000472.jpg", "output": "detection/000000000472_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000474.jpg", "output": "edge/000000000474_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000474.jpg", "output": "detection/000000000474_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000486.jpg", "output": "edge/000000000486_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000486.jpg", "output": "detection/000000000486_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000488.jpg", "output": "edge/000000000488_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000488.jpg", "output": "detection/000000000488_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000490.jpg", "output": "edge/000000000490_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000490.jpg", "output": "detection/000000000490_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000491.jpg", "output": "edge/000000000491_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000491.jpg", "output": "detection/000000000491_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000502.jpg", "output": "edge/000000000502_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000502.jpg", "output": "detection/000000000502_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000508.jpg", "output": "edge/000000000508_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000510.jpg", "output": "edge/000000000510_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000510.jpg", "output": "detection/000000000510_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000514.jpg", "output": "edge/000000000514_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000514.jpg", "output": "detection/000000000514_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000520.jpg", "output": "edge/000000000520_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000520.jpg", "output": "detection/000000000520_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000529.jpg", "output": "edge/000000000529_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000529.jpg", "output": "detection/000000000529_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000531.jpg", "output": "edge/000000000531_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000531.jpg", "output": "detection/000000000531_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000532.jpg", "output": "edge/000000000532_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000532.jpg", "output": "detection/000000000532_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000536.jpg", "output": "edge/000000000536_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000536.jpg", "output": "detection/000000000536_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000540.jpg", "output": "edge/000000000540_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000540.jpg", "output": "detection/000000000540_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000542.jpg", "output": "edge/000000000542_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000542.jpg", "output": "detection/000000000542_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000544.jpg", "output": "edge/000000000544_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000544.jpg", "output": "detection/000000000544_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000560.jpg", "output": "edge/000000000560_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000560.jpg", "output": "detection/000000000560_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000562.jpg", "output": "edge/000000000562_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000562.jpg", "output": "detection/000000000562_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000564.jpg", "output": "edge/000000000564_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000564.jpg", "output": "detection/000000000564_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000569.jpg", "output": "edge/000000000569_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000569.jpg", "output": "detection/000000000569_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000572.jpg", "output": "edge/000000000572_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000572.jpg", "output": "detection/000000000572_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000575.jpg", "output": "edge/000000000575_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000575.jpg", "output": "detection/000000000575_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000581.jpg", "output": "edge/000000000581_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000581.jpg", "output": "detection/000000000581_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000584.jpg", "output": "edge/000000000584_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000584.jpg", "output": "detection/000000000584_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000589.jpg", "output": "edge/000000000589_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000589.jpg", "output": "detection/000000000589_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000590.jpg", "output": "edge/000000000590_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000590.jpg", "output": "detection/000000000590_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000595.jpg", "output": "edge/000000000595_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000595.jpg", "output": "detection/000000000595_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000597.jpg", "output": "edge/000000000597_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000597.jpg", "output": "detection/000000000597_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000599.jpg", "output": "edge/000000000599_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000599.jpg", "output": "detection/000000000599_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000605.jpg", "output": "edge/000000000605_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000605.jpg", "output": "detection/000000000605_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000612.jpg", "output": "edge/000000000612_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000612.jpg", "output": "detection/000000000612_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000620.jpg", "output": "edge/000000000620_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000620.jpg", "output": "detection/000000000620_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000623.jpg", "output": "edge/000000000623_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000623.jpg", "output": "detection/000000000623_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000625.jpg", "output": "edge/000000000625_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000625.jpg", "output": "detection/000000000625_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000626.jpg", "output": "edge/000000000626_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000626.jpg", "output": "detection/000000000626_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000629.jpg", "output": "edge/000000000629_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000629.jpg", "output": "detection/000000000629_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000634.jpg", "output": "edge/000000000634_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000634.jpg", "output": "detection/000000000634_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000636.jpg", "output": "edge/000000000636_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000636.jpg", "output": "detection/000000000636_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000641.jpg", "output": "edge/000000000641_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000641.jpg", "output": "detection/000000000641_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000643.jpg", "output": "edge/000000000643_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000643.jpg", "output": "detection/000000000643_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}
+{"input": "input/000000000650.jpg", "output": "edge/000000000650_edge.png", "instruction": "Detect edges in the input image.", "task": "edge_detection"}
+{"input": "input/000000000650.jpg", "output": "detection/000000000650_det.png", "instruction": "Detect objects in the image with bounding boxes.", "task": "object_detection"}

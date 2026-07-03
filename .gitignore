@@ -1,0 +1,27 @@
+# Models (27GB)
+flux_models/
+
+# Training outputs
+outputs/
+lora_weights/
+
+# Training data images (keep manifest.jsonl)
+data/train/input/
+data/train/edge/
+data/train/detection/
+data/train/depth/
+data/coco/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Misc
+*.log
+.DS_Store
